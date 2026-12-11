@@ -1,0 +1,11 @@
+{
+  "name": "relay-time-away",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Coverage-aware time-away and automation portfolio demo",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check app.js && node --check engine.js"
+  }
+}
